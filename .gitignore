@@ -1,0 +1,8 @@
+# Big local dependencies, rebuilt rather than cloned
+models/
+pylib/
+
+# Runtime leftovers
+*.log
+__pycache__/
+*.srt
